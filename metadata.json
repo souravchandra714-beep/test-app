@@ -1,0 +1,6 @@
+{
+  "name": "Health Record & Medicine Tracker",
+  "description": "An intuitive and secure personal medical record manager and smart medicine reminder system. Keep track of healthcare documents, doctor contacts, prescription schedules, and intake history in one accessible hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
